@@ -16,7 +16,7 @@
     "registry": "https://registry.npmjs.org"
   },
   "repository": {},
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "inspirecloud dev",
     "deploy": "inspirecloud deploy"
